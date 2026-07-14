@@ -1,0 +1,6 @@
+{
+  "name": "CleverFlow",
+  "description": "Enterprise-grade workspace desk for video production and project management featuring secure Google Auth account sync, direct Google Drive draft submissions, and real-time bidirectional Google Sheets tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
